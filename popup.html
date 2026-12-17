@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SnapAway</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><div class="logo">✦</div><div><h1>SnapAway</h1><p>Disappear. Reappear. Own the meeting.</p></div></header>
+  <section class="status"><span class="dot"></span><span id="status">Ready on this tab</span></section>
+  <div class="actions">
+    <button id="hide" class="primary">✦ Disappear now</button>
+    <button id="show" class="secondary">✧ Reappear</button>
+  </div>
+  <button class="secondary" id="capture">Capture empty room in 5s</button><label class="toggle"><span><b>Snap gesture</b><small>Pinch and release to toggle</small></span><input id="gesture" type="checkbox" checked><i></i></label>
+  <label class="toggle"><span><b>Cinematic sound</b><small>Play a subtle cosmic sound</small></span><input id="sound" type="checkbox" checked><i></i></label>
+  <label class="range"><span><b>Particle intensity</b><output id="intensityValue">70%</output></span><input id="intensity" type="range" min="20" max="100" value="70"></label>
+  <p class="hint">For best results click Capture, step away and wait 5 seconds. Keep the camera still. Pinch your thumb and middle or index finger, then release. Use camera off for privacy.</p>
+  <footer>SnapAway v0.3 · Camera processing happens locally</footer>
+  <script src="popup.js"></script>
+</body></html>
+
